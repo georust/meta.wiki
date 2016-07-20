@@ -1,6 +1,3 @@
-#Geo Rust Ecosystem
-
-
 <table style="width:100%">
 
   <tr>
