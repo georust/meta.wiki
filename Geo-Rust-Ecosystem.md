@@ -13,7 +13,7 @@
          <li><a href="https://github.com/georust/rust-geo/">geo</a></li>
          <li><a href="https://github.com/georust/rust-geocoding/">geocoding</a></li>
          <li>geo-validation (?)</li>
-         <li>tpology (?)</li>
+         <li>topology (?)</li>
          <li>spatial-index (?)</li>
          <li>...</li>
        </ul>
